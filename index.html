@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title data-lang="site_title">Lockt - Online password generator</title>
+    <link rel="icon" type="lockt/ico" href="/assets/lockt_logo_ico.ico">
+    <link rel="stylesheet" href="main.css">
+</head>
+<body>
+    <header class="header">
+        <div class="logo">
+            <a href="index.html" class="logo-link">
+                <img src="/assets/lockt_logo.png" class="logo-img">
+                <img src="/assets/lockt_logo_hover.png" class="logo-img-hover">
+            </a>
+        </div>
+        <div class="nav-menu">
+            <ul class="nav-list">
+                <li class="nav-li" id="language-section">
+                    <div class="language-change">
+                        <p class="text-nav" data-lang="change_language">English</p>
+                        <p class="text-nav arrow">↓</p>
+                    </div>
+                    <div class="language-menu">
+                        <h1 class="main-footer" data-lang="nav_language">Language</h1>
+                        <p class="text-lang" data-key="en">English</p>
+                        <p class="text-lang" data-key="ua">Українська</p>
+                        <p class="text-lang" data-key="pl">Polska</p>
+                    </div>
+                </li>
+                <li class="nav-li">
+                    <img src="/assets/faq_but.png" class="faq-img">
+                    <img src="/assets/faq_but_hover.png" class="faq-img-hover">
+                </li>
+                <li class="nav-li">
+                    <img src="/assets/history_but.png" class="history-img">
+                    <img src="/assets/history_but_hover.png" class="history-img-hover">
+                    <div class="history-menu">
+                        <h1 class="main-footer" data-lang="nav_history">History</h1>
+                        <div class="history-list"></div>
+                    </div>
+                </li>
+            </ul>
+        </div>
+    </header>
+    <div class="main">
+        <div class="generator">
+            <h1 class="main-h-anim" data-lang="hero_title">Lockt is a powerful and customiseable tool for generating passwords</h1>
+            <div class="generate-and-copy">
+                <div class="generate">
+                    <p class="but-generate" id="generate-but" data-lang="btn_generate">GENERATE</p>
+                </div>
+                <div class="copy">
+                    <div class="copy-message">
+                        <p class="text" data-lang="msg_copied">Password copied!</p>
+                    </div>
+                    <input class="copybox" readonly id="password-output">
+                    <p class="but-copy">
+                        <img src="/assets/copy_but.png" class="copy-img">
+                    </p>
+                    <p class="but-regenerate">
+                        <img src="/assets/regenerate_but.png" class="regenerate-img">
+                    </p>
+                </div>
+            </div>
+            <div class="options">
+                <p class="but-options active" id="options-but" data-lang="btn_options">OPTIONS</p>
+                <div class="options-box show">
+                    <div class="lenght">
+                        <p class="text lenght-text" data-lang="opt_length">Length of password</p>
+                        <div class="lenght-inputs">
+                            <input class="range-input" type="range" id="length-slider" min="4" max="64" value="12">
+                            <input class="lenght-input" type="number" id="pass-lenght" min="4" max="64" value="12">
+                        </div>
+                    </div>
+                    <div class="checkboxes">
+                        <div class="checkboxes1">
+                            <div class="checkbox">
+                                <label class="checkbox-label">
+                                    <input type="checkbox" id="uppercase">
+                                    <span class="check-span"></span>
+                                    <p class="text" data-lang="opt_uppercase">Uppercase</p>
+                                </label>
+                            </div>
+                            <div class="checkbox">
+                                <label class="checkbox-label">
+                                    <input type="checkbox" id="lowercase">
+                                    <span class="check-span"></span>
+                                    <p class="text" data-lang="opt_lowercase">Lowercase</p>
+                                </label>
+                            </div>
+                        </div>
+                        <div class="checkboxes2">
+                            <div class="checkbox">
+                                <label class="checkbox-label">
+                                    <input type="checkbox" id="numbers">
+                                    <span class="check-span"></span>
+                                    <p class="text" data-lang="opt_numbers">Numbers</p>
+                                </label>
+                            </div>
+                            <div class="checkbox">
+                                <label class="checkbox-label">
+                                    <input type="checkbox" id="symbols">
+                                    <span class="check-span"></span>
+                                    <p class="text" data-lang="opt_symbols">Symbols</p>
+                                </label>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="custom-input">
+                        <p class="text custom-text" data-lang="opt_custom_label">Custom input</p>
+                        <input class="custom" type="text" id="custom-symbols" maxlength="36"
+                        data-lang="opt_custom_placeholder"
+                        placeholder="Characters that must be in the password">
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="info">
+            <h1 class="main-h" data-lang="info_title">How to use Lockt</h1>
+            <div class="info-labels">
+                <div class="info-label scroll-animate">
+                    <p class="main-label" data-lang="card_1_title">Input</p>
+                    <img class="label-img" src="/assets/1card_background.png">
+                    <p class="text-label" data-lang="card_1_text">Choose how long your password should be and which characters to include.</p>
+                </div>
+                <div class="info-label scroll-animate">
+                    <p class="main-label" data-lang="card_2_title">Generate</p>
+                    <img class="label-img" src="/assets/2card_background.png">
+                    <p class="text-label" data-lang="card_2_text">Instantly generate a strong, secure password with a single click. No more weak combinations.</p>
+                </div>
+                <div class="info-label scroll-animate">
+                    <p class="main-label" data-lang="card_3_title">Use</p>
+                    <img class="label-img" src="/assets/3card_background.png">
+                    <p class="text-label" data-lang="card_3_text">Copy your new password and use it to lock down your social media, banking, and email accounts.</p>
+                </div>
+            </div>
+        </div>
+        <footer class="footer">
+            <div class="footer-main">
+                <div class="footer-div">
+                    <a href="index.html" class="logo-link-footer">
+                        <img src="/assets/lockt_logo.png" class="logo-img-footer">
+                        <img src="/assets/lockt_logo_hover.png" class="logo-img-hover-footer">
+                    </a>
+                </div>
+                <div class="footer-div">
+                    <p class="main-footer" data-lang="footer_pages">Pages</p>
+                    <a href="index.html" class="text" id="text-link-footer" data-lang="footer_main">Main</a>
+                    <a href="faq.html" class="text" id="text-link-footer" data-lang="footer_faq">FAQ</a>
+                </div>
+                <div class="footer-div">
+                    <p class="main-footer" data-lang="footer_connect">Connect</p>
+                    <a href="https://github.com/KDPShehe" class="text" id="text-link-footer">GitHub</a>
+                    <a href="https://linkedin.com/in/mark-holovenko-05a001290" class="text" id="text-link-footer">Linkedin</a>
+                </div>
+            </div>
+            <p class="text-footer" data-lang="footer_copyright">&copy; 2026 Lockt. All rights reserved.</p>
+        </footer>
+    </div>
+    <script src="translations.js" defer></script>
+    <script src="main.js" defer></script>
+</body>
+</html>

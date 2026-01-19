@@ -486,7 +486,7 @@ function historyRender() {
                 <div class="pass-label">
                     <input class="history-pass" readonly value="${item.password}" style="font-size: ${dynamicFontSize}">
                     <button class="copy-btn" data-pass="${item.password}">
-                        <img src="/assets/copy_but.png" class="copy-img-history">
+                        <img src="./assets/copy_but.png" class="copy-img-history">
                     </button>
                     <p class="copy-message-history">${textMessage}</p>
                 </div>
